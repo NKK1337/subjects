@@ -1,0 +1,10 @@
+:host {
+  display: block;
+  padding: 12px 16px;
+  border: 1px solid #e3e5ea;
+  border-radius: 10px;
+  background: #fff;
+}
+.title { margin: 0 0 8px; font-weight: 600; }
+p { margin: 4px 0; }
+.empty { color: #6b7280; }

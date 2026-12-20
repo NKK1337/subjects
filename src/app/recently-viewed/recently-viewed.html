@@ -1,0 +1,7 @@
+<p class="title">ბოლოს ნანახი</p>
+
+@for (p of items(); track $index) {
+  <p>{{ p.name }}</p>
+} @empty {
+  <p class="empty">ჯერ არაფერიც არ გინახავს</p>
+}
